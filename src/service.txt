@@ -1,0 +1,3 @@
+hotfix-only service
+- feature branches PR directly to release branches
+- no sprint branch / no sprint-branch funnel
